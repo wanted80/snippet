@@ -31,7 +31,7 @@ COPY --chown=${LOCAL_UID}:${LOCAL_GID} site site
 
 CMD ["bin/snippet", "validate"]
 
-FROM php:8.5-cli-trixie@sha256:dbf32b33595283b79fd1a37ebc1614bdf1b83d3750daad9a57d67dbb9b96ec16 AS development-account
+FROM php:8.5-cli-trixie@sha256:e33c9c494e41d56e18c4e9609b98dbdeac68682916cd7d2917582492a6e15618 AS development-account
 
 ARG LOCAL_UID=1000
 ARG LOCAL_GID=1000
